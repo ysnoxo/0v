@@ -1,18 +1,11 @@
 {
-"update_isforce":true,  
-"update_isapk":true,  
-"update_title":"Update new version",  
-"update_content":"You cant update if you are using modded version. Please use official version on our homepage (JustTube.app).
-<br></br>
-<b>Release Info</b>
-<br>- Version: 2.0.0</br>
-<br>- Size: 18.7MB</br>
-<br></br>
-<br><b>Change logs</b></br>
-<br>- Fix S9, Fstb, Fsty providers.</br>
-<br>- Fix bugs.</br>",  
-"update_build":"2",  
-"update_version":"2.0.0",
-"update_link":"https://github.com/ysnoxo/st/raw/main/app_V2.apk",  
-"pkg_uninstall":"com.Vancedflix.lotus",  
+  "update_isforce": true,
+  "update_isapk": true,
+  "update_title": "Update new version",
+  "update_content": "You can't update if you are using a modded version. Please use the official version on our homepage (JustTube.app).\n<br><br><b>Release Info</b>\n<br>- Version: 2.0.0\n<br>- Size: 18.7MB\n<br><br><b>Change logs</b>\n<br>- Fix S9, Fstb, Fsty providers.\n<br>- Fix bugs.",
+  "update_build": "2",
+  "update_version": "2.0.0",
+  "update_link": "https://github.com/ysnoxo/st/raw/main/app_V2.apk",
+  "pkg_uninstall_content": "Please uninstall old version. You can restart app to get your watchlist back.",
+  "pkg_uninstall": "com.Vancedflix.lotus"
 }

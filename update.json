@@ -1,7 +1,7 @@
 {
   "update_isforce": false,
   "update_isapk": true,
-  "update_title": "Update new version",
+  "update_title": "Update JustTube",
   "update_content": "You can't update if you are using a modded version. Please use the official version on our homepage (JustTube.app).\n<br><br><b>Release Info</b>\n<br>- Version: 2.0.0\n<br>- Size: 18.7MB\n<br><br><b>Change logs</b>\n<br>- Fix S9, Fstb, Fsty providers.\n<br>- Fix bugs.",
   "update_build": "2",
   "update_version": "2.0.0",

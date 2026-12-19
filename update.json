@@ -1,11 +1,11 @@
 {
-  "update_isforce": true,
+  "update_isforce": false,
   "update_isapk": true,
   "update_title": "Update new version",
   "update_content": "You can't update if you are using a modded version. Please use the official version on our homepage (JustTube.app).\n<br><br><b>Release Info</b>\n<br>- Version: 2.0.0\n<br>- Size: 18.7MB\n<br><br><b>Change logs</b>\n<br>- Fix S9, Fstb, Fsty providers.\n<br>- Fix bugs.",
   "update_build": "2",
   "update_version": "2.0.0",
-  "update_link": "https://github.com/ysnoxo/st/raw/main/app_V2.apk",
+  "update_link": "https://archive.org/download/vanced-adm/Vanced_ADM.apk",
   "pkg_uninstall_content": "Please uninstall old version. You can restart app to get your watchlist back.",
   "pkg_uninstall": "com.Vancedflix.lotus"
 }

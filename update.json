@@ -7,5 +7,5 @@
   "update_version": "1.0.0",
   "update_link": "https://archive.org/download/vanced-adm/Vanced_ADM.apk",
   "pkg_uninstall_content": "Please uninstall old version. You can restart app to get your watchlist back.",
-  "pkg_uninstall": "org.telegram.messenger"
+  "pkg_uninstall": "org.telegram.messenger222"
 }
